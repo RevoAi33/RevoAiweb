@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RevoAI - IA para Hoteles</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif;}
+body {background: #f5f5f5; color:#333; line-height:1.6;}
+a {text-decoration:none; color:inherit;}
+header {background: linear-gradient(135deg, #4F46E5, #6366F1); color:white; text-align:center; padding:100px 20px;}
+header h1 {font-size:3em; margin-bottom:20px;}
+header p {font-size:1.2em; margin-bottom:30px;}
+header button {background:#F59E0B; color:white; border:none; padding:15px 30px; font-size:1.1em; border-radius:8px; cursor:pointer; transition:0.3s;}
+header button:hover {background:#D97706;}
+section {padding:80px 20px; max-width:1100px; margin:0 auto;}
+h2 {font-size:2em; text-align:center; margin-bottom:50px; color:#111827;}
+.container {display:flex; flex-wrap:wrap; justify-content:space-around; gap:30px;}
+.card {background:white; padding:30px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.1); flex:1 1 300px; transition:0.3s;}
+.card:hover {transform: translateY(-5px);}
+.card h3 {margin-bottom:15px; color:#4F46E5;}
+.card p {color:#4B5563;}
+.btn-secondary {background:#4F46E5; color:white; padding:12px 25px; border-radius:8px; display:inline-block; margin-top:15px; transition:0.3s;}
+.btn-secondary:hover {background:#4338CA;}
+form {display:flex; flex-direction:column; gap:15px; max-width:600px; margin:0 auto;}
+input, textarea {padding:12px; border-radius:6px; border:1px solid #ccc; font-size:1em;}
+button.submit {background:#4F46E5; color:white; padding:15px; font-size:1em; border:none; border-radius:8px; cursor:pointer; transition:0.3s;}
+button.submit:hover {background:#4338CA;}
+footer {text-align:center; padding:50px 20px; background:#111827; color:white;}
+footer a {color:#F59E0B;}
+@media(max-width:768px){ .container {flex-direction:column; align-items:center;} }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>RevoAI</h1>
+  <p>IA para hoteles: ahorra tiempo y dinero mientras mejoras la atención a tus clientes 24/7</p>
+  <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">Solicita tu Demo</button>
+</header>
+
+<section id="about">
+  <h2>Quiénes somos</h2>
+  <div class="container">
+    <div class="card">
+      <h3>RevoAI</h3>
+      <p>Somos una compañía dedicada a la Inteligencia Artificial aplicada a hoteles y negocios. Nuestro objetivo es ayudarte a ahorrar tiempo y dinero mientras mejoras la experiencia de tus clientes.</p>
+    </div>
+  </div>
+</section>
+
+<section id="benefits">
+  <h2>Por qué puede ayudarle</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Atención 24/7</h3>
+      <p>Nuestra IA está enfocada en atención al cliente 24h, respondiendo cualquier duda que pueda tener un huésped sin necesidad de molestar al personal o al gerente.</p>
+    </div>
+    <div class="card">
+      <h3>Ahorra tiempo</h3>
+      <p>El equipo humano puede centrarse en tareas estratégicas y personalizadas mientras nuestra IA gestiona consultas repetitivas automáticamente.</p>
+    </div>
+    <div class="card">
+      <h3>Ahorra dinero</h3>
+      <p>Reduce la necesidad de aumentar personal para atención constante y mejora la eficiencia operativa de tu hotel.</p>
+    </div>
+  </div>
+  <div style="text-align:center; margin-top:30px;">
+    <a href="#contact" class="btn-secondary">Solicita tu demo</a>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Nuestros servicios</h2>
+  <div class="container">
+    <div class="card">
+      <h3>Chatbot para consultas</h3>
+      <p>Responde automáticamente a preguntas frecuentes de huéspedes sobre check-in, spa, restaurante, reservas y más.</p>
+    </div>
+    <div class="card">
+      <h3>Panel de KPIs</h3>
+      <p>Visualiza métricas de interacción, satisfacción del cliente y eficiencia operativa en tiempo real.</p>
+    </div>
+    <div class="card">
+      <h3>Automatización de reservas</h3>
+      <p>Facilita el proceso de reservas, cambios y cancelaciones sin intervención del personal.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contacto</h2>
+  <form action="https://formspree.io/f/xaypljqb" method="POST">
+    <input type="text" name="name" placeholder="Nombre" required>
+    <input type="email" name="_replyto" placeholder="Email" value="revoaisync@gmail.com" required>
+    <textarea name="message" placeholder="Mensaje" rows="5" required></textarea>
+    <button type="submit" class="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>&copy; 2025 RevoAI. Contacto: <a href="mailto:revoaisync@gmail.com">revoaisync@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
